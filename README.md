@@ -1,26 +1,30 @@
-# Web UI Components & Kanban Task Card
+# HTML & CSS Interface Exercises
 
-A collection of front-end practice work focused on building interface components with HTML and CSS.
+A small collection of front-end practice pages built with HTML and CSS.
 
-## Included
+## Included pages
 
-- `trello card.html` — a styled Kanban/Trello-inspired task card interface.
-- `task.html` — an Arabic, right-to-left task-entry form demonstrating common HTML form elements and basic CSS styling.
+- `trello card.html` — a responsive, Trello-inspired Kanban task-card concept with priority, tags, progress, metadata, avatars, and status styling.
+- `task.html` — an Arabic right-to-left task-entry form demonstrating a container layout, labels, text input, select menu, inline emphasis, and a submit button.
 
 ## Run locally
 
-No build tools are required for these standalone HTML pages.
+No build tools or package installation are required.
 
-1. Clone or download this repository.
+1. Clone or download the repository.
 2. Open either HTML file in a modern web browser.
 
-## Technologies
+## Technologies and concepts
 
-- HTML5
-- CSS3
-- Responsive layout fundamentals
-- Right-to-left (RTL) page layout in the Arabic form
+- HTML5 semantic structure and form elements
+- CSS3 layout, spacing, typography, colours, hover states, and responsive styling
+- Right-to-left (RTL) layout for Arabic content
+- Inline SVG icons in the Kanban card concept
 
-## Purpose
+## Scope
 
-These files are front-end learning and interface-design exercises. They are presented as practice work, not as a production task-management application.
+These are front-end learning and interface-design exercises. The pages are standalone UI examples; the task form does not currently persist submitted tasks to a database.
+
+## Author
+
+**Mohamed Chandoul** · [GitHub](https://github.com/mohamedchandoul71-blip) · [LinkedIn](https://www.linkedin.com/in/mohamed-chandoul-1a3a5832a/)
